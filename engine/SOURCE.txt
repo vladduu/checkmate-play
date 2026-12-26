@@ -1,0 +1,11 @@
+Stockfish.js 19 (c) 2026, Chess.com, LLC
+Based on Stockfish (c) T. Romstad, M. Costalba, J. Kiiski, G. Linscott and other contributors.
+https://github.com/official-stockfish/Stockfish
+Stockfish 19 full WASM, single and multi-threaded, unmodified npm stockfish@19.0.2.
+License GPLv3, see GPL.txt in this directory. No warranty.
+Corresponding source, including Emscripten glue and build scripts
+https://github.com/nmrugg/stockfish.js/tree/6ab3d63f7fe06d609b113f1caff2eac039542843
+Source archive
+https://github.com/nmrugg/stockfish.js/archive/6ab3d63f7fe06d609b113f1caff2eac039542843.zip
+Use the upstream README build instructions, npm run build and npm run build-single.
+Network download from https://tests.stockfishchess.org/api/nn/nn-1a298aa575a0.nnue
